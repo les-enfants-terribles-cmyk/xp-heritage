@@ -1,6 +1,7 @@
 ---
 title: "Black Myth: Wukong, son verdict : 10/10"
 date: 2026-10-20
+ageAuMoment: 9
 rubrique: test-du-mois
 resume: "Un jeu réputé très dur, une mythologie chinoise qui le fascine, et un enfant qui apprend à perdre sans s'énerver."
 jeu: "Black Myth: Wukong"

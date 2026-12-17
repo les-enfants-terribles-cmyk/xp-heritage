@@ -16,7 +16,7 @@ permalink: /a-propos/
 <section class="joueur joueur-2" aria-label="{{ site.gamerRole }}">
 <p class="joueur-etiquette"><span class="pixel">P2</span> {{ site.gamerRole }}</p>
 <h2>{{ site.gamer }}</h2>
-<p>{{ site.ageGamer }} ans, testeur officiel. Il joue, il perd, il recommence, et il donne son avis sans filtre. Ses réponses sont publiées avec ses mots à lui.</p>
+<p>Testeur officiel depuis ses {{ site.ageDebut }} ans. Il joue, il perd, il recommence, et il donne son avis sans filtre. Ses réponses sont publiées avec ses mots à lui.</p>
 </section>
 </div>
 

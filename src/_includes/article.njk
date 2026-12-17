@@ -6,7 +6,7 @@ layout: base.njk
   <header class="article-tete">
     <p class="article-rubrique"><a href="{{ ('/rubriques/' + rub.slug + '/') | url }}">{{ rub.nom }}</a></p>
     <h1>{{ title }}</h1>
-    <p class="article-meta">Publié le <time datetime="{{ page.date | dateIso }}">{{ page.date | dateFr }}</time>, par {{ site.parent }} et {{ site.gamer }} ({{ site.ageGamer }} ans)</p>
+    <p class="article-meta">Publié le <time datetime="{{ page.date | dateIso }}">{{ page.date | dateFr }}</time>, par {{ site.parent }} et {{ site.gamer }}{% if ageAuMoment %} ({{ ageAuMoment }} ans){% endif %}</p>
   </header>
 
   {% if illustration %}{% image illustration, illustrationAlt, illustrationLegende %}{% endif %}

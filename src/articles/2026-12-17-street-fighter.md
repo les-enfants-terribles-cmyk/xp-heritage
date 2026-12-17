@@ -1,6 +1,7 @@
 ---
 title: "Street Fighter, son verdict : 9/10"
 date: 2026-12-17
+ageAuMoment: 9
 rubrique: jeux-de-papa
 resume: "Mon premier jeu de combat, testé par mon fils : Akuma, le code secret, et un combo qu'il n'a toujours pas sorti."
 
@@ -84,7 +85,7 @@ Je préfère Street Fighter Alpha 2 parce qu'il y a plus de super coups.
 
 ## Le coin des parents
 
-Street Fighter est classé PEGI 12 (à vérifier selon la version) et Young Gojo a 9 ans. On joue dans le salon, avec moi. Il ne joue jamais la semaine quand il a école. Parfois pendant les vacances, sinon une fois dans le week-end. Les manips, c'est moi qui les lui ai montrées.
+Street Fighter est classé PEGI 12 (à vérifier selon la version) et Young Gojo a 9 ans en décembre 2026. On joue dans le salon, avec moi. Il ne joue jamais la semaine quand il a école. Parfois pendant les vacances, sinon une fois dans le week-end. Les manips, c'est moi qui les lui ai montrées.
 
 ## Le bilan
 
